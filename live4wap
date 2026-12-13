@@ -6,7 +6,12 @@
       "cookie": ""
     }
   ],
-  "proxy": "https://vk10.lovable.app/api/public/proxy?u=",
+    "proxy": [
+    "https://vk10.lovable.app/api/public/proxy?u=",
+    "https://tv4wap.lovable.app/api/proxy?u=",
+    "https://jute-chappal.lovable.app/api/public/hls?url="
+  ],
+ 
   "urls": {
     "master_url": "https://dishmt.slivcdn.com/hls/live/{id}/{name}/master.m3u8?hdnea=exp=1797194145~acl=/*~id=55388876959293101209233330674717~hmac=2b08a297835395ba30c3f83ef7237d72ddb7477b9cff9084c49332e33be8748b",
     "quality_url": "https://dishmt.slivcdn.com/hls/live/{id}/{name}/hdntl=exp=1797259668~acl=%2f*~id=f26c0890-5abf-4de7-a549-1e1a48796bac~data=hdntl~hmac=af8e127f7e9b970b54c3ad63328f6d614bb0bc3447e9e4be85fdb35a63566852/master_{quality}.m3u8"
