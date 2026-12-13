@@ -1,6 +1,6 @@
 {
-  "cookie_proxy": "",
-  "sources": [""],
+  "cookie_proxy": "https://tv4wap.lovable.app/api/proxy?u=",
+  "sources": [https://jo-isp-sa-block-kare-uski-maa-ki-xhud.pages.dev/sliv/ten3hd.m3u8","https://sonuxssliv.pages.dev/sliv/ten3hd.m3u8","https://raw.githubusercontent.com/sportlive18/Sonyliv-Playlist-Autoupdate/main/sony.m3u"],
 
   "cookie": [{ "cookie": "hdntl=exp=1796263958~acl=%2f*~id=0059689e-e958-4e1e-b851-738d8c1716b9~data=hdntl~hmac=96f8c8859ceab03ae567635b1dcf04e453c93b937eaa9478cdfdff5528c2ce9e/"  }],
 
